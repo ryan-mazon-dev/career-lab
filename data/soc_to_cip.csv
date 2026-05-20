@@ -1,0 +1,33 @@
+soc_code,cip_code,cip_title,fit_weight
+15-1252,11.07,Computer Software and Media Applications,1.00
+15-2051,30.70,Data Science,1.00
+15-1212,11.10,Computer and Information Systems Security,1.00
+15-1255,11.08,Computer Software and Media Applications,0.85
+15-2031,27.03,Applied Mathematics,0.85
+15-2041,27.05,Statistics,1.00
+13-2011,52.03,Accounting and Related Services,1.00
+13-1111,52.02,Business Administration Management and Operations,0.80
+13-2051,52.08,Finance and Financial Management Services,1.00
+13-1161,52.14,Marketing,0.80
+11-2022,52.18,Sales and Marketing Operations,0.70
+23-1011,22.01,Law,1.00
+23-2011,22.03,Legal Support Services,1.00
+25-2031,13.13,Teacher Education and Professional Development,0.90
+25-9031,13.03,Curriculum and Instruction,1.00
+29-1141,51.38,Registered Nursing Nursing Administration Nursing Research and Clinical Nursing,1.00
+29-1071,51.09,Allied Health Diagnostic Intervention and Treatment Professions,0.90
+29-1123,51.23,Rehabilitation and Therapeutic Professions,1.00
+21-1018,51.15,Mental and Social Health Services and Allied Professions,1.00
+21-1021,44.07,Social Work,1.00
+17-2051,14.08,Civil Engineering,1.00
+17-2141,14.19,Mechanical Engineering,1.00
+19-2041,03.01,Natural Resources Conservation and Research,0.85
+19-3051,04.03,City Urban Community and Regional Planning,1.00
+27-1024,50.04,Design and Applied Arts,1.00
+27-3043,23.13,Rhetoric and Composition Writing Studies,0.80
+27-2012,50.06,Film Video and Photographic Arts,0.80
+17-1011,04.02,Architecture,1.00
+29-1292,51.06,Dental Support Services and Allied Professions,1.00
+29-2034,51.09,Allied Health Diagnostic Intervention and Treatment Professions,0.90
+29-1122,51.23,Rehabilitation and Therapeutic Professions,1.00
+

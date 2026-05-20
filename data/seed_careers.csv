@@ -1,0 +1,41 @@
+soc_code,title,family,description,median_wage,p90_wage,employment,projected_growth,annual_openings,education,education_years,training_cost,credential_risk,remote_score,live_demand,autonomy,creativity,analytical_depth,social_intensity,stress,work_life_balance,learning_appetite,physical_demands,environment_office,mission_alignment,confidence,source_coverage,source_year
+15-1252,Software Developers,Technology,Design and build software systems and applications,132270,208620,1795200,17,153900,Bachelor,4,95000,28,92,88,76,72,86,42,58,70,88,8,95,58,91,90,2024
+15-2051,Data Scientists,Technology,Extract insight from complex data using statistics and machine learning,112590,194410,202900,34,20100,Bachelor,4,102000,30,88,92,72,64,96,46,54,68,94,6,96,62,90,88,2024
+15-1212,Information Security Analysts,Technology,Protect systems through risk analysis monitoring and response,120360,182370,180700,33,17700,Bachelor,4,91000,34,82,91,68,48,88,52,72,62,90,5,96,76,89,86,2024
+15-1255,Web and Digital Interface Designers,Technology,Create digital interfaces and interactive product experiences,98350,168200,119200,15,10500,Bachelor,4,82000,36,86,78,74,88,74,54,50,68,76,4,94,54,84,78,2024
+15-2031,Operations Research Analysts,Analytics,Use mathematical models to improve complex decisions and systems,91420,150680,118500,23,10900,Bachelor,4,88000,29,78,82,70,50,94,48,54,70,86,4,94,64,87,84,2024
+15-2041,Statisticians,Analytics,Design analyses and interpret data for science business and policy,104860,169650,37400,11,3200,Master,6,132000,38,80,74,76,56,95,38,45,72,91,3,94,68,86,83,2024
+29-1141,Registered Nurses,Healthcare,Coordinate patient care education and clinical support,93600,132680,3172800,6,194500,Bachelor,4,86000,24,18,71,55,38,62,82,82,52,72,55,28,92,92,91,2024
+29-1071,Physician Assistants,Healthcare,Diagnose illness develop treatment plans and practice medicine on teams,133260,173780,159800,20,12800,Master,6,162000,35,12,86,62,34,72,86,86,48,82,42,18,94,95,88,2024
+29-1123,Physical Therapists,Healthcare,Help patients recover movement and manage pain after injury or illness,101020,139890,255100,14,15000,Doctorate,7,178000,42,10,73,69,40,66,86,70,60,78,72,16,92,91,86,2024
+21-1018,Mental Health Counselors,Counseling,Support clients through emotional behavioral and mental health challenges,60080,98210,449300,18,48100,Master,6,118000,45,42,76,66,50,58,92,78,54,80,20,62,96,84,80,2024
+13-2011,Accountants and Auditors,Finance,Prepare analyze and verify financial records and controls,81820,137280,1538500,6,126500,Bachelor,4,79000,26,64,68,58,30,76,48,56,62,66,4,94,46,90,88,2024
+13-1111,Management Analysts,Business,Advise organizations on strategy operations and performance improvement,101190,172280,1049800,11,95000,Bachelor,4,90000,33,72,80,75,62,78,72,68,54,82,10,88,52,88,84,2024
+13-2051,Financial Analysts,Finance,Evaluate investments markets and business performance,101910,180760,376900,9,30500,Bachelor,4,92000,31,70,76,66,42,86,58,66,58,82,4,94,44,87,84,2024
+13-1161,Market Research Analysts,Business,Study markets customers and competitors to guide decisions,83650,145220,846800,8,75500,Bachelor,4,78000,30,74,77,66,70,78,62,56,64,74,4,92,50,86,82,2024
+11-2022,Sales Managers,Business,Lead sales teams and revenue strategy for organizations,138060,239200,606200,5,49400,Bachelor,4,77000,37,62,72,68,58,62,90,82,48,66,18,80,46,85,80,2024
+23-1011,Lawyers,Legal,Advise clients and represent legal interests in complex matters,151160,239200,846300,5,34600,Doctorate,7,225000,44,58,69,78,52,86,86,88,42,82,5,90,70,88,84,2024
+23-2011,Paralegals and Legal Assistants,Legal,Support legal research documentation and case preparation,61150,98190,354300,1,37500,Associate,2,39000,25,52,54,58,34,68,66,70,52,62,3,88,54,86,82,2024
+25-2031,Secondary School Teachers,Education,Teach academic subjects and support adolescent learning,65500,106380,1095700,1,68300,Bachelor,4,72000,22,16,58,56,66,60,92,74,55,72,18,64,93,88,86,2024
+25-9031,Instructional Coordinators,Education,Design curriculum assess learning programs and support educators,74620,117550,221000,2,19800,Master,6,105000,31,46,60,68,72,70,78,60,62,76,8,78,88,84,80,2024
+47-2111,Electricians,Skilled Trades,Install maintain and repair electrical power and control systems,62540,102300,762600,11,80400,Apprenticeship,3,22000,18,4,74,58,28,62,70,62,54,62,80,12,62,91,88,2024
+47-2152,Plumbers and Pipefitters,Skilled Trades,Install and repair piping systems for buildings and infrastructure,62170,104120,482700,6,43100,Apprenticeship,3,24000,18,3,65,56,24,58,66,64,52,58,85,10,64,90,87,2024
+49-9081,Wind Turbine Service Technicians,Skilled Trades,Maintain and repair wind turbine equipment and systems,62280,90220,11300,60,1800,Certificate,1,18000,32,2,79,62,32,58,54,74,48,70,88,6,86,88,80,2024
+47-2231,Solar Photovoltaic Installers,Skilled Trades,Assemble install and maintain solar panel systems,48980,74600,35700,48,4600,Certificate,1,14000,30,2,76,58,30,54,62,70,52,66,82,8,82,88,80,2024
+17-2051,Civil Engineers,Engineering,Plan design and oversee infrastructure and construction projects,99690,159560,341800,6,22500,Bachelor,4,89000,28,48,68,70,44,78,66,66,62,78,22,80,82,90,87,2024
+17-2141,Mechanical Engineers,Engineering,Design test and improve mechanical devices and systems,102320,157470,286100,11,20900,Bachelor,4,91000,28,46,70,68,58,82,58,58,62,80,16,84,70,90,86,2024
+19-2041,Environmental Scientists,Environment,Use science to protect ecosystems human health and natural resources,78680,133660,82100,7,7200,Bachelor,4,82000,30,38,68,72,48,82,54,58,66,82,34,62,94,86,82,2024
+19-3051,Urban and Regional Planners,Public Service,Develop land use plans for communities and regions,81910,123950,43200,4,3700,Master,6,112000,34,48,62,70,66,78,72,58,58,80,18,72,86,84,80,2024
+27-1024,Graphic Designers,Creative,Create visual concepts for products brands and communications,61850,106260,267200,2,21100,Bachelor,4,72000,42,70,56,70,96,52,62,54,58,62,4,92,48,82,76,2024
+27-3043,Writers and Authors,Creative,Develop written content for media books business and culture,73090,138320,153700,5,15100,Bachelor,4,68000,46,84,58,86,90,64,36,52,66,74,2,90,64,78,72,2024
+27-2012,Producers and Directors,Creative,Lead film television theater and media production,85950,189760,181000,7,16100,Bachelor,4,82000,50,45,66,80,94,58,86,88,42,68,24,72,60,78,72,2024
+33-3051,Police and Patrol Officers,Public Service,Protect communities enforce laws and respond to emergencies,76420,113910,665400,3,54400,Certificate,1,9000,22,1,55,58,26,60,90,95,42,64,88,8,82,89,84,2024
+21-1021,Child Family and School Social Workers,Public Service,Help people solve social emotional and family challenges,58570,89920,368500,5,34400,Bachelor,4,65000,28,30,66,62,42,58,92,82,48,82,22,68,96,86,82,2024
+35-1011,Chefs and Head Cooks,Hospitality,Direct food preparation kitchen operations and menu execution,60530,98500,172400,8,24400,Certificate,1,19000,35,2,62,72,84,46,88,86,38,64,76,8,78,54,82,2024
+13-1081,Logisticians,Operations,Coordinate supply chains purchasing transportation and inventory flow,81520,128550,237100,19,24500,Bachelor,4,76000,27,58,82,64,44,82,62,66,56,70,10,86,58,88,84,2024
+13-1071,Human Resources Specialists,Business,Recruit support and manage workforce programs and policies,72420,121080,946500,8,86700,Bachelor,4,71000,25,62,70,58,48,62,78,58,62,66,6,90,56,88,85,2024
+29-1292,Dental Hygienists,Healthcare,Provide preventive oral care screening and patient education,94010,118400,214100,9,16400,Associate,2,48000,21,4,70,62,28,54,84,60,58,60,64,12,80,86,90,2024
+29-2034,Radiologic Technologists,Healthcare,Perform diagnostic imaging exams and support clinical teams,80120,110470,229700,6,15400,Associate,2,52000,22,3,66,54,26,64,78,64,54,62,58,16,78,89,85,2024
+29-1122,Occupational Therapists,Healthcare,Help people develop recover and adapt daily living skills,98450,135450,146400,12,9700,Master,6,145000,36,16,73,70,54,66,88,66,56,80,44,28,92,88,84,2024
+17-1011,Architects,Creative,Design buildings and spaces balancing function safety and aesthetics,96830,159120,130600,8,8800,Bachelor,5,112000,42,48,62,70,90,74,68,70,50,74,12,84,66,84,78,2024
+49-3011,Aircraft Mechanics and Service Technicians,Skilled Trades,Inspect repair and maintain aircraft systems and equipment,79340,116070,164100,5,12400,Certificate,2,36000,24,1,63,58,30,76,60,76,50,64,82,8,70,88,84,2024

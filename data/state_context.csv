@@ -1,0 +1,14 @@
+state_code,state_name,metro_anchor,regional_price_parity,wage_index,opportunity_index,remote_market,family_strengths
+CA,California,Los Angeles Bay Area San Diego,113,1.18,94,86,Technology|Creative|Healthcare|Engineering|Analytics
+NY,New York,New York City Albany Buffalo,110,1.12,91,82,Finance|Legal|Creative|Business|Healthcare
+TX,Texas,Austin Dallas Houston,97,1.03,88,76,Technology|Energy|Business|Healthcare|Skilled Trades
+WA,Washington,Seattle Spokane Tacoma,108,1.13,89,88,Technology|Analytics|Healthcare|Engineering|Environment
+MA,Massachusetts,Boston Worcester Cambridge,111,1.11,90,84,Healthcare|Education|Technology|Science|Finance
+NC,North Carolina,Raleigh Charlotte Durham,94,0.98,82,73,Technology|Healthcare|Finance|Education|Business
+CO,Colorado,Denver Boulder Colorado Springs,105,1.04,80,82,Technology|Environment|Engineering|Healthcare|Creative
+IL,Illinois,Chicago Springfield Peoria,101,1.01,78,72,Finance|Operations|Healthcare|Education|Legal
+FL,Florida,Miami Tampa Orlando,103,0.96,76,69,Healthcare|Hospitality|Business|Public Service|Skilled Trades
+AZ,Arizona,Phoenix Tucson Mesa,101,0.96,74,71,Healthcare|Technology|Operations|Skilled Trades|Education
+GA,Georgia,Atlanta Savannah Augusta,96,0.97,79,70,Business|Operations|Technology|Healthcare|Creative
+PA,Pennsylvania,Philadelphia Pittsburgh Harrisburg,99,0.99,75,68,Healthcare|Education|Finance|Skilled Trades|Public Service
+
